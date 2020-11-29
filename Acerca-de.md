@@ -1,0 +1,1 @@
+Proyecto para realizar citas en un consultorío u hospital en el que se registran especialidades de doctores y se puede ir registrando pacientes y doctores para poder realizar distintas acciones como crear citas, consultar citas, etc.
